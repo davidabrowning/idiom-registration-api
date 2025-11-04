@@ -1,0 +1,6 @@
+@IdiomRegistrationApi_HostAddress = http://localhost:5173
+
+GET {{IdiomRegistrationApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
